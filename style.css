@@ -1,0 +1,78 @@
+body {
+  background: #0b1d2a;
+  color: #eef3f7;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+}
+
+.screen {
+  display: none;
+  max-width: 420px;
+  margin: auto;
+  padding: 20px;
+}
+
+.screen.active {
+  display: block;
+}
+
+h1, h2, h3 {
+  margin-bottom: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  font-size: 18px;
+  border: none;
+  border-radius: 14px;
+  background: #12344d;
+  color: white;
+}
+
+button:hover {
+  background: #174a70;
+}
+
+small {
+  opacity: 0.8;
+}
+
+#calendar,
+#exercise-box {
+  background: #102c44;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+#day-number {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+#timer,
+#pause-timer {
+  font-size: 54px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+/* BARRA DE PROGRESSO */
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #0e2234;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  transition: width 1s linear;
+}

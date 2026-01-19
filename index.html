@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calistenia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<!-- TELA 1: USUÁRIO -->
+<div id="screen-user" class="screen active">
+  <h1>Calistenia</h1>
+  <p>Quem vai treinar?</p>
+
+  <button onclick="selectUser('joao')">
+    João<br>
+    <small>190cm · 96kg · 17 anos</small>
+  </button>
+
+  <button onclick="selectUser('pedro')">
+    Pedro<br>
+    <small>173cm · 75kg · 51 anos</small>
+  </button>
+</div>
+
+<!-- TELA 2: DASHBOARD -->
+<div id="screen-dashboard" class="screen">
+  <h2 id="month"></h2>
+
+  <div id="calendar">
+    <div id="day-number"></div>
+    <div id="day-name"></div>
+  </div>
+
+  <p id="streak">🔥 0 dias seguidos</p>
+  <button onclick="startWorkout()">Iniciar treino</button>
+</div>
+
+<!-- TELA 3: EXERCÍCIO -->
+<div id="screen-workout" class="screen">
+  <h2 id="section-title"></h2>
+
+  <div id="exercise-box">
+    <h3 id="exercise-name"></h3>
+    <p id="exercise-desc"></p>
+  </div>
+
+  <div class="progress-bar">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <div id="timer">--</div>
+
+  <div id="buttons">
+    <button onclick="completeExercise()">Concluir</button>
+    <button onclick="skipExercise()">Pular</button>
+    <button onclick="addTime()">+10s</button>
+  </div>
+</div>
+
+<!-- TELA 4: PAUSA -->
+<div id="screen-pause" class="screen">
+  <h2>Prepare-se</h2>
+
+  <div class="progress-bar">
+    <div class="progress-fill" id="pause-fill"></div>
+  </div>
+
+  <div id="pause-timer">10</div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
